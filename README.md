@@ -1,8 +1,22 @@
-# pill for macOS
+# Pill for macOS
 
-pill 是一款支持 SSH、SFTP、RDP 和 VNC 的 macOS 客户端。界面支持简体中文和英文。
+Pill 是一款支持 SSH、SFTP、RDP 和 VNC 的 macOS 客户端。界面支持简体中文和英文。
 
-**0.24.0 预览版 · 构建 41** 适用于搭载 Apple 芯片的 Mac，需 macOS 14 或更高版本。
+**0.24.7 预览版 · 构建 48** 适用于搭载 Apple 芯片的 Mac，需 macOS 14 或更高版本。
+
+[下载 Pill-0.24.7-macOS-arm64.dmg](https://github.com/JiyuPan/Pill-release/releases/download/v0.24.7/Pill-0.24.7-macOS-arm64.dmg)
+
+## RDP 和 VNC 全屏
+
+- 点窗口左上角的绿色按钮进入 macOS 全屏空间。按 ⌥⌘F 或点双箭头，可让远程画面铺满当前窗口，保留窗口原有的位置和大小。
+- 将指针停在主窗口左边缘，或按 ⌘B，浮出会话侧栏。切换 SSH、SFTP、RDP 和 VNC 会话时保持全屏，侧栏不会挤压画面，也无需重新连接。
+- 半透明退出按钮优先显示在画面黑边内。没有足够空间时，按钮贴在左侧，可上下拖动。将指针移到顶部或底部中央可临时显示工具栏。
+
+## 性能与本机数据
+
+- SFTP 文件浏览与批量传输分开处理。大目录筛选在后台执行，连续输入时取消过期查询。
+- 远程桌面被遮挡或最小化时，减少画面刷新和剪贴板轮询。支持暂停输出的 RDP 服务端还可暂停发送画面。
+- 在「设置 → 本机数据」中可查看配置和内置网络数据的位置。启动时检查上次异常退出留下的临时文件，保留已编辑的副本。
 
 ## Tailscale 设备与连接
 
@@ -12,13 +26,14 @@ pill 是一款支持 SSH、SFTP、RDP 和 VNC 的 macOS 客户端。界面支持
 
 ## 安装
 
-[下载 pill-0.24.0-macOS-arm64.dmg](https://github.com/JiyuPan/pill-release/releases/download/v0.24.0/pill-0.24.0-macOS-arm64.dmg)，打开磁盘映像，将 pill 拖到 Applications。升级前请先保存工作并退出正在运行的 pill。
+打开磁盘映像，将 Pill 拖到“应用程序”文件夹。升级前请先保存工作并退出正在运行的 Pill。
 
 本版使用临时签名（ad hoc），未经 Apple 公证，macOS 可能阻止首次打开。
 
-SHA-256  
-`d4b43fdd2dc1e104fc946196dcdddfa38f18396094ffeff0d31b583a92817926`
+**SHA-256**
 
-磁盘映像内附 vnc-view 的对应源码、构建说明与 GPLv3 许可。该许可适用范围见映像内的 vnc-view-NOTICE.txt。
+`665b8d928b6af50b9f4f25411043e1cc12a15369c5f249b73c947db1bdf39336`
 
-[查看全部版本](https://github.com/JiyuPan/pill-release/releases)
+磁盘映像内附 `vnc-view` 的对应源码、构建说明和 GPLv3 许可。许可范围见映像内的 `vnc-view-NOTICE.txt`。
+
+[查看全部版本](https://github.com/JiyuPan/Pill-release/releases)
